@@ -1,0 +1,2 @@
+# BRIGHT_ADAMS_JUNIOR_SCHOOL
+A school website
